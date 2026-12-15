@@ -1,0 +1,108 @@
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%"   stop-color="#060b1e"/>
+      <stop offset="55%"  stop-color="#071424"/>
+      <stop offset="100%" stop-color="#061520"/>
+    </linearGradient>
+
+    <!-- Teal glow at bottom-left, like the reference -->
+    <radialGradient id="glowBL" cx="12%" cy="88%" r="42%">
+      <stop offset="0%"   stop-color="#007a6e" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#007a6e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Dark teal lift on the right (makes orbital pop) -->
+    <radialGradient id="glowR" cx="70%" cy="52%" r="36%">
+      <stop offset="0%"   stop-color="#0a3040" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0a3040" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="0.75" fill="#22d3ee" opacity="0.12"/>
+    </pattern>
+
+    <filter id="glow" x="-30%" y="-80%" width="160%" height="260%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="220" rx="14" fill="url(#bg)"/>
+  <rect width="900" height="220" rx="14" fill="url(#dots)"/>
+  <ellipse cx="105" cy="215" rx="220" ry="170" fill="url(#glowBL)"/>
+  <ellipse cx="680" cy="118" rx="230" ry="155" fill="url(#glowR)"/>
+
+  <!-- Terminal prompt -->
+  <text x="48" y="45"
+    font-family="'Fira Code','Courier New',monospace"
+    font-size="13"
+    fill="#22d3ee"
+    opacity="0.85">~ $ whoami</text>
+  <!-- Cursor block -->
+  <rect x="136" y="32" width="7" height="15" rx="1" fill="#22d3ee" opacity="0.85"/>
+
+  <!-- Name: solid white, huge, left-aligned -->
+  <text x="48" y="112"
+    font-family="'Segoe UI','Arial Black',system-ui,sans-serif"
+    font-size="54"
+    font-weight="800"
+    letter-spacing="-0.5"
+    fill="#ffffff">Rishabh Dwivedi</text>
+
+  <!-- Role subtitle -->
+  <text x="48" y="144"
+    font-family="'Fira Code','Courier New',monospace"
+    font-size="13"
+    fill="#8b949e"
+    letter-spacing="0.5">Full-Stack Developer  ·  Open Source Builder  ·  Problem Solver</text>
+
+  <!-- Pill: filled cyan -->
+  <rect x="48" y="162" width="128" height="27" rx="13.5" fill="#22d3ee"/>
+  <text x="112" y="180"
+    text-anchor="middle"
+    font-family="'Fira Code',monospace"
+    font-size="12"
+    font-weight="600"
+    fill="#06101e">@rishabh062</text>
+
+  <!-- Pill: outlined -->
+  <rect x="186" y="162" width="150" height="27" rx="13.5" fill="none" stroke="#30363d" stroke-width="1.5"/>
+  <circle cx="202" cy="175.5" r="3.5" fill="#22d3ee"/>
+  <text x="271" y="180"
+    text-anchor="middle"
+    font-family="'Fira Code',monospace"
+    font-size="12"
+    fill="#8b949e">shipping in public</text>
+
+  <!-- Orbital decoration (right side) -->
+  <circle cx="768" cy="108" r="78"
+    stroke="#22d3ee" stroke-width="1" stroke-opacity="0.18" fill="none"/>
+  <circle cx="768" cy="108" r="52"
+    stroke="#22d3ee" stroke-width="1" stroke-opacity="0.28" fill="none"/>
+  <circle cx="768" cy="108" r="26"
+    stroke="#22d3ee" stroke-width="1.2" stroke-opacity="0.55"
+    fill="rgba(34,211,238,0.07)"/>
+  <text x="768" y="113"
+    text-anchor="middle"
+    font-family="'Fira Code',monospace"
+    font-size="14"
+    fill="#22d3ee"
+    opacity="0.9"
+    filter="url(#glow)">&lt;/&gt;</text>
+
+  <!-- Dots exactly on their rings -->
+  <!-- Red-orange on outer ring, top-right (45° from top): x=768+78·sin45°≈823, y=108−78·cos45°≈53 -->
+  <circle cx="823" cy="53"  r="5"   fill="#ff7b72" filter="url(#glow)"/>
+  <!-- Cyan on middle ring, right (90° from top): x=768+52=820, y=108 -->
+  <circle cx="820" cy="108" r="4.5" fill="#22d3ee" filter="url(#glow)"/>
+  <!-- Purple on outer ring, bottom-left (225° from top): x=768−55≈713, y=108+55≈163 -->
+  <circle cx="713" cy="163" r="3.5" fill="#a371f7" filter="url(#glow)"/>
+
+  <!-- Subtle border -->
+  <rect width="900" height="220" rx="14"
+    fill="none" stroke="#22d3ee" stroke-width="1" opacity="0.08"/>
+</svg>

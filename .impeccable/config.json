@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "marquee",
+        "value": "*",
+        "files": [
+          "D:/My Resume/Rishabh062/preview.html"
+        ],
+        "createdAt": "2026-12-15T20:10:45.671Z",
+        "reason": "Typing badge is an external animated SVG that mirrors the actual GitHub profile embed — removing animation would misrepresent what visitors see"
+      }
+    ]
+  }
+}

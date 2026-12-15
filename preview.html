@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>GitHub Profile Preview — rishabh062</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+  --bg:#0d1117;
+  --bg2:#161b22;
+  --bg3:#21262d;
+  --border:#30363d;
+  --text:#c9d1d9;
+  --muted:#8b949e;
+  --dim:#484f58;
+  --blue:#58a6ff;
+  --purple:#a371f7;
+  --cyan:#22d3ee;
+  --fire:#ff6b6b;
+  --radius:12px;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:'Segoe UI',system-ui,sans-serif;
+  line-height:1.6;
+  min-height:100vh;
+}
+body::before{
+  content:'';
+  display:block;
+  height:3px;
+  background:linear-gradient(90deg,var(--blue),var(--purple),var(--cyan));
+}
+
+.wrapper{max-width:980px;margin:0 auto;padding:32px 24px 80px}
+
+/* ── topbar ── */
+.topbar{
+  display:flex;align-items:center;gap:10px;
+  margin-bottom:24px;padding:10px 16px;
+  background:var(--bg2);border:1px solid var(--border);border-radius:8px;
+  font-size:12px;color:var(--muted);font-family:'Fira Code',monospace;
+}
+.topbar .dot{
+  width:8px;height:8px;border-radius:50%;flex-shrink:0;
+  background:var(--cyan);
+}
+.topbar .repo{color:var(--blue)}
+.topbar .spacer{flex:1}
+.topbar .badge{
+  background:rgba(34,211,238,.08);
+  border:1px solid rgba(34,211,238,.25);
+  color:var(--cyan);
+  padding:2px 10px;border-radius:20px;font-size:11px;
+}
+
+/* ── notice ── */
+.notice{
+  background:rgba(88,166,255,.05);
+  border:1px solid rgba(88,166,255,.18);
+  border-radius:8px;padding:12px 18px;margin-bottom:28px;
+  font-size:13px;color:var(--muted);
+  display:flex;gap:10px;align-items:flex-start;
+}
+.notice a{color:var(--blue);text-decoration:none}
+.notice a:hover{text-decoration:underline}
+
+/* ── gradient-border panel ── */
+.panel{
+  position:relative;
+  background:linear-gradient(145deg,var(--bg2) 0%,#0d1117 100%);
+  border-radius:var(--radius);
+  padding:28px 24px;
+  margin-bottom:24px;
+  overflow:hidden;
+}
+.panel::before{
+  content:'';
+  position:absolute;inset:0;
+  border-radius:var(--radius);
+  padding:1px;
+  background:linear-gradient(135deg,
+    rgba(88,166,255,.22) 0%,
+    rgba(163,113,247,.14) 50%,
+    rgba(34,211,238,.22) 100%
+  );
+  -webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+  -webkit-mask-composite:xor;
+  mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+  mask-composite:exclude;
+  pointer-events:none;
+}
+.panel-header{
+  font-size:18px;font-weight:600;
+  margin-bottom:20px;
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  background:linear-gradient(90deg,var(--blue),var(--purple),var(--cyan));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  background-clip:text;
+}
+
+/* ── md-body mirrors GitHub's div align=center ── */
+.md-body{text-align:center}
+.md-body hr{border:none;border-top:1px solid var(--border);margin:28px 0}
+.md-body p{color:var(--muted);font-size:14px;margin:0 0 16px}
+.md-body blockquote{
+  border-left:3px solid rgba(34,211,238,.4);
+  padding:4px 16px;color:var(--muted);
+  font-style:italic;font-size:14px;text-align:left;
+  display:inline-block;margin:0 auto 20px;
+}
+
+/* ── images ── */
+img{max-width:100%;height:auto;display:block;margin:0 auto}
+img.inline{display:inline-block;margin:3px}
+
+/* ── stats row ── */
+.stats-row{
+  display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:20px;
+}
+.stats-row img{flex:1;min-width:260px;max-width:460px}
+
+/* ── animated placeholder for generated SVGs ── */
+.placeholder{
+  background:var(--bg2);
+  border:1px dashed rgba(34,211,238,.25);
+  border-radius:10px;padding:56px 24px;
+  text-align:center;position:relative;overflow:hidden;
+}
+.placeholder::after{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(90deg,transparent 0%,rgba(34,211,238,.04) 50%,transparent 100%);
+  transform:translateX(-100%);
+  animation:shimmer 2.8s ease-in-out infinite;
+}
+@keyframes shimmer{to{transform:translateX(100%)}}
+.ph-icon{font-size:44px;display:block;margin-bottom:14px}
+.ph-label{
+  color:var(--cyan);font-family:'Fira Code',monospace;
+  font-size:13px;margin-bottom:10px;display:block;
+}
+.ph-desc{color:var(--muted);font-size:13px;max-width:440px;margin:0 auto}
+.ph-desc strong{color:var(--text)}
+
+/* ── badge section ── */
+.badge-section{text-align:center}
+.badge-cat{
+  color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:1.5px;
+  margin:20px 0 10px;
+  display:flex;align-items:center;justify-content:center;gap:10px;
+}
+.badge-cat::before,.badge-cat::after{
+  content:'';flex:1;max-width:72px;height:1px;
+}
+.badge-cat::before{background:linear-gradient(90deg,transparent,var(--border))}
+.badge-cat::after{background:linear-gradient(90deg,var(--border),transparent)}
+
+/* ── footer ── */
+footer{
+  text-align:center;color:var(--muted);font-size:12px;
+  margin-top:60px;padding-top:20px;
+  border-top:1px solid var(--border);
+  font-family:'Fira Code',monospace;
+}
+footer a{color:var(--blue);text-decoration:none}
+footer a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<div class="wrapper">
+
+  <!-- topbar -->
+  <div class="topbar">
+    <span class="dot"></span>
+    <span>rishabh062 / <span class="repo">rishabh062</span> · README.md</span>
+    <span class="spacer"></span>
+    <span class="badge">⬆ daily · 02:00 UTC</span>
+  </div>
+
+  <!-- notice -->
+  <div class="notice">
+    <span>ℹ️</span>
+    <div>
+      <strong style="color:var(--text)">What you're seeing:</strong>
+      Your GitHub profile README rendered in GitHub dark theme.
+      Sections marked <em style="color:var(--cyan)">«generated»</em> are placeholders —
+      the <a href="./.github/workflows/profile-update.yml">GitHub Actions workflow</a> builds those SVGs on first push (daily at 02:00 UTC / 07:30 IST thereafter).
+      Stats cards need an internet connection to load.
+    </div>
+  </div>
+
+  <div class="md-body">
+
+    <!-- HEADER -->
+    <div class="panel" style="padding:0;margin-bottom:24px">
+      <img src="./assets/header.svg" width="100%" alt="header" style="display:block;border-radius:11px"/>
+    </div>
+
+    <!-- Typing badge -->
+    <p style="margin:0 0 32px">
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=1200&color=22D3EE&center=true&vCenter=true&random=false&width=600&lines=Full-Stack+Developer+%F0%9F%9A%80;React+%7C+Next.js+%7C+Node.js+%7C+TypeScript" alt="typing"/>
+    </p>
+
+    <hr/>
+
+    <!-- GitHub Stats -->
+    <div class="panel">
+      <div class="panel-header">⚡ GitHub Stats</div>
+      <div class="stats-row">
+        <img src="https://github-readme-stats.vercel.app/api?username=rishabh062&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&ring_color=22d3ee&icon_color=58a6ff&text_color=c9d1d9&title_color=22d3ee" alt="stats"/>
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishabh062&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&text_color=c9d1d9&title_color=22d3ee&langs_count=8" alt="languages"/>
+      </div>
+      <p style="margin:0 0 20px">
+        <img src="https://streak-stats.demolab.com?user=rishabh062&theme=github-dark-blue&hide_border=true&background=0d1117&ring=22D3EE&fire=FF6B6B&currStreakLabel=22D3EE&sideLabels=8b949e&dates=8b949e&stroke=22d3ee20" alt="streak"/>
+      </p>
+      <p style="margin:0">
+        <img src="https://github-profile-trophy.vercel.app/?username=rishabh062&theme=onestar&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="trophies"/>
+      </p>
+    </div>
+
+    <hr/>
+
+    <!-- 3D Contribution City -->
+    <div class="panel">
+      <div class="panel-header">🏙️ Contribution City</div>
+      <blockquote>Every bar is a day of code. The skyline grows with every push.</blockquote>
+      <br/>
+      <div class="placeholder">
+        <span class="ph-icon">🏙️</span>
+        <span class="ph-label">profile-3d-contrib/profile-night-rainbow.svg  «generated»</span>
+        <div class="ph-desc">
+          Built by <strong>yoshi389111/github-profile-3d-contrib</strong> on first push.<br/>
+          Your 365-day contribution history rendered as a glowing isometric city — every push raises the skyline.
+        </div>
+      </div>
+    </div>
+
+    <hr/>
+
+    <!-- Fish -->
+    <div class="panel">
+      <div class="panel-header">🐟 The Fish</div>
+      <blockquote>It swims through the grid and eats every empty square — your empty days don't last long.</blockquote>
+      <br/>
+      <div class="placeholder">
+        <span class="ph-icon">🐟</span>
+        <span class="ph-label">dist/ocean-dark.svg  «generated»</span>
+        <div class="ph-desc">
+          Built by <strong>Platane/snk</strong> on first push (2× slower than default).<br/>
+          An animated fish swimming through your contribution graph, devouring every empty day.
+        </div>
+      </div>
+    </div>
+
+    <hr/>
+
+    <!-- Activity -->
+    <div class="panel">
+      <div class="panel-header">📈 Activity</div>
+      <img src="https://github-readme-activity-graph.vercel.app/graph?username=rishabh062&theme=github-compact&bg_color=0d1117&color=22d3ee&line=22d3ee&point=ff6b6b&area=true&area_color=22d3ee&hide_border=true" alt="activity graph"/>
+    </div>
+
+    <hr/>
+
+    <!-- Tech Stack -->
+    <div class="panel">
+      <div class="panel-header">🛠️ Tech Stack</div>
+      <div class="badge-section">
+        <div class="badge-cat">Languages</div>
+        <img class="inline" src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="ts"/>
+        <img class="inline" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="js"/>
+        <img class="inline" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="py"/>
+        <img class="inline" src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="cpp"/>
+
+        <div class="badge-cat">Frontend</div>
+        <img class="inline" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="react"/>
+        <img class="inline" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="next"/>
+        <img class="inline" src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="tailwind"/>
+        <img class="inline" src="https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" alt="shadcn"/>
+
+        <div class="badge-cat">Backend &amp; DB</div>
+        <img class="inline" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="node"/>
+        <img class="inline" src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="express"/>
+        <img class="inline" src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="pg"/>
+        <img class="inline" src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="mongo"/>
+        <img class="inline" src="https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white" alt="prisma"/>
+
+        <div class="badge-cat">Tools</div>
+        <img class="inline" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="git"/>
+        <img class="inline" src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" alt="docker"/>
+        <img class="inline" src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" alt="vscode"/>
+      </div>
+    </div>
+
+    <hr/>
+
+    <p style="margin-top:16px">
+      <img src="https://komarev.com/ghpvc/?username=rishabh062&label=Profile+Views&color=22d3ee&style=flat" alt="views"/>
+    </p>
+    <p style="margin-top:8px;font-size:12px;color:#484f58">✨ Auto-updated daily by GitHub Actions</p>
+
+  </div>
+
+  <footer>
+    Preview for <a href="https://github.com/rishabh062/rishabh062">github.com/rishabh062</a> ·
+    Open <code>preview.html</code> in a browser · Stats cards require internet ·
+    Generated SVGs (🏙️ city &amp; 🐟 fish) appear after first push
+  </footer>
+
+</div>
+</body>
+</html>

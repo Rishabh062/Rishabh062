@@ -1,0 +1,8 @@
+{
+  "max_repos": 10,
+  "include_forked_repos": false,
+  "animation_duration": 4,
+  "section_to_hide": {
+    "action": "default"
+  }
+}

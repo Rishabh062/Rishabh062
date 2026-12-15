@@ -1,198 +1,108 @@
-
 <div align="center">
 
-# Rishabh Dwivedi
+<img src="./assets/header.svg" width="100%" alt="Rishabh Dwivedi — header" />
 
-### Senior Frontend Engineer · AI Interfaces · Product Engineering
+<br/>
 
-**I build high-performance web applications, intuitive interfaces, and AI-powered products.**
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=1200&color=22D3EE&center=true&vCenter=true&random=false&width=600&lines=Full-Stack+Developer+%F0%9F%9A%80;React+%7C+Next.js+%7C+Node.js+%7C+TypeScript)](https://git.io/typing-svg)
 
-[Portfolio](https://rishabh-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/rishabh-dwivedi-28737b1a0/) · [GitHub](https://github.com/rishabh062) · [Dev.to](https://dev.to/rishabh062)
-
-</div>
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=800&lines=Senior+Frontend+Engineer;Building+AI-powered+products;React+%7C+Next.js+%7C+TypeScript;Engineering+interfaces+that+scale" alt="Typing SVG" />
-</div>
+<br/>
 
 ---
 
-### About
-
-I'm a **Senior Frontend Engineer** with 4 years of experience building production-grade web applications from the ground up.
-
-As an early engineering hire at **Medvolt.AI**, I've taken ownership of frontend architecture, product development, performance optimization, and delivery across multiple products — from complex scientific platforms to AI-powered conversational interfaces.
-
-I enjoy working at the intersection of **engineering, design, AI, and product thinking** — turning complex ideas into intuitive, scalable, and performant experiences.
-
-- 🚀 Building production-ready applications with **React, Next.js & TypeScript**
-- 🤖 Engineering **AI-powered interfaces**, streaming experiences and multi-model integrations
-- ⚡ Obsessed with **performance, architecture, developer experience and UI quality**
-- 🏗️ Experienced in building products from **0 → production**
-- 👥 Leading a small engineering team while remaining hands-on
-- 🌱 Exploring AI-assisted engineering, modern full-stack architectures and better ways to build software
-
----
-
-### What I Build
+## ⚡ GitHub Stats
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-#### 🧬 MedGraph
-**AI-powered Drug Discovery Platform**
-
-Building complex scientific interfaces for molecular visualization, experimental data, interactive tables and research workflows.
-
-`Next.js` · `React` · `TanStack Query` · `Mol*` · `React-NGL` · `MUI`
-
+<td>
+<img src="https://github-readme-stats.vercel.app/api?username=rishabh062&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&ring_color=22d3ee&icon_color=58a6ff&text_color=c9d1d9&title_color=22d3ee" height="195" alt="stats"/>
 </td>
-<td width="50%" valign="top">
-
-#### 🤖 AI Creative Agent
-**Production AI Conversational Interface**
-
-Built an AI agent experience with streaming responses, conversation management, analytics dashboards, admin workflows and scalable UI components.
-
-`Next.js 16` · `TypeScript` · `Tailwind CSS` · `Shadcn UI`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 🔎 AI Toolhouse
-**AI Tools Discovery Platform**
-
-Built and scaled an AI tools directory with thousands of listings, search, filtering, SEO-driven acquisition and performance-focused architecture.
-
-`Next.js` · `React` · `SCSS` · `MUI` · `SEO`
-
-</td>
-<td width="50%" valign="top">
-
-#### 🖼️ Wire2React
-**AI-Powered Wireframe to Code**
-
-A platform that transforms UI wireframes into React code using multiple AI providers, with authentication, credits and real-time previews.
-
-`Next.js` · `TypeScript` · `Tailwind CSS` · `AI APIs`
-
+<td>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishabh062&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&text_color=c9d1d9&title_color=22d3ee&langs_count=8" height="195" alt="languages"/>
 </td>
 </tr>
 </table>
 
----
+<br/>
 
-### Tech Stack
+<img src="https://streak-stats.demolab.com?user=rishabh062&theme=github-dark-blue&hide_border=true&background=0d1117&ring=22D3EE&fire=FF6B6B&currStreakLabel=22D3EE&sideLabels=8b949e&dates=8b949e&stroke=22d3ee20" alt="streak" />
 
-#### Frontend & UI Engineering
+<br/>
 
-<p>
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-<img src="https://img.shields.io/badge/SCSS-C76494?style=flat-square&logo=sass&logoColor=white" />
-<img src="https://img.shields.io/badge/Material_UI-007FFF?style=flat-square&logo=mui&logoColor=white" />
-<img src="https://img.shields.io/badge/Shadcn_UI-000000?style=flat-square&logo=shadcnui&logoColor=white" />
-</p>
+<img src="https://github-profile-trophy.vercel.app/?username=rishabh062&theme=onestar&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="trophies" />
 
-#### State, Data & Architecture
-
-<p>
-<img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" />
-<img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white" />
-<img src="https://img.shields.io/badge/REST_APIs-005571?style=flat-square&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/NextAuth-000000?style=flat-square&logo=next.js&logoColor=white" />
-<img src="https://img.shields.io/badge/OAuth-4285F4?style=flat-square&logo=google&logoColor=white" />
-</p>
-
-#### Performance & Web Engineering
-
-- SSR · SSG · ISR · CSR
-- Core Web Vitals & Lighthouse optimization
-- Multi-layer caching & data-fetching optimization
-- Rendering optimization & large dataset handling
-- Technical SEO · Structured data · Schema markup
-- Responsive design & accessibility-conscious UI
-- Component architecture & reusable design systems
-
-#### AI & Full-Stack Development
-
-<p>
-<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" />
-<img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=google&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-</p>
-
-- AI streaming & conversational UX
-- Multi-model integrations
-- Prompt engineering & AI workflows
-- AI-assisted development with Claude Code
-- Next.js API routes & backend integrations
-
-#### Tools & Platforms
-
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
-</p>
+<br/>
 
 ---
 
-### GitHub Activity
+## 🏙️ Contribution City
 
-<div align="center">
+> *Every bar is a day of code. The skyline grows with every push.*
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=rishabh062&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution city" />
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishabh062&layout=compact&theme=transparent&hide_border=true" />
-
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=rishabh062&theme=transparent&hide_border=true" />
-
-</div>
+<br/>
 
 ---
 
-### Beyond Code
+## 🐟 The Fish
 
-- 🏆 CodeChef — Global Rank **76** in the July 2022 Long Challenge
-- 🌍 **400+ open-source contributions** across FOSSASIA, startups and personal projects
-- ✍️ Technical content creator with **13,000+ LinkedIn followers**
-- 📈 Grew AI Toolhouse organically through engineering, SEO and content strategy
+> *It swims through the grid and eats every empty square — your empty days don't last long.*
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"  srcset="./dist/ocean-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./dist/ocean.svg" />
+  <img alt="fish eating empty days" src="./dist/ocean-dark.svg" />
+</picture>
+
+<br/>
 
 ---
 
-### Let's Connect
+## 📈 Activity
 
-I'm always interested in conversations around frontend architecture, AI products, developer tooling, engineering leadership and building great products.
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rishabh062&theme=github-compact&bg_color=0d1117&color=22d3ee&line=22d3ee&point=ff6b6b&area=true&area_color=22d3ee&hide_border=true" width="100%" alt="activity graph"/>
 
-<p align="center">
-<a href="https://www.linkedin.com/in/rishabh-dwivedi-28737b1a0/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://rishabh-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Explore-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="https://dev.to/rishabh062">
-<img src="https://img.shields.io/badge/Dev.to-Read-000000?style=for-the-badge&logo=devdotto&logoColor=white" />
-</a>
-</p>
+<br/>
 
-<div align="center">
+---
 
-*"Good software isn't just built to work. It's built to scale, feel intuitive, and solve the right problem."*
+## 🛠️ Tech Stack
+
+**Languages**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
+
+**Backend & DB**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
+
+<br/>
+
+---
+
+<img src="https://komarev.com/ghpvc/?username=rishabh062&label=Profile+Views&color=22d3ee&style=flat" alt="profile views" />
+
+*✨ Auto-updated daily by GitHub Actions*
 
 </div>
