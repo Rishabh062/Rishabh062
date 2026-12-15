@@ -64,6 +64,7 @@ jobs:
 
       - name: Slow down fish animation (2×)
         run: |
+          chmod +w dist/ocean.svg dist/ocean-dark.svg 2>/dev/null || true
           python3 - <<'EOF'
           import re
           for f in ['dist/ocean.svg', 'dist/ocean-dark.svg']:
