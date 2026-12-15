@@ -31,6 +31,7 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add profile-3d-contrib/
           git diff --staged --quiet || git commit -m "chore: 3D city — $(date -u +'%Y-%m-%d')"
+          git pull --rebase
           git push
 
   # ── 2. Fish eating empty days ─────────────────────────────────────────────
@@ -80,4 +81,5 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add dist/
           git diff --staged --quiet || git commit -m "chore: fish SVG — $(date -u +'%Y-%m-%d')"
+          git pull --rebase
           git push

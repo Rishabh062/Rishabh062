@@ -39,7 +39,7 @@
 
 > *Every bar is a day of code. The skyline grows with every push.*
 
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution city" />
+<img src="./profile-3d-contrib/profile-customize.svg" width="100%" alt="3D contribution city" />
 
 <br/>
 
